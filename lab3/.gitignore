@@ -1,0 +1,9 @@
+/main
+/child
+/*.o
+/.vscode/
+/report/*.aux
+/report/*.log
+/report/*.out
+/report/*.toc
+/report/*.xdv
